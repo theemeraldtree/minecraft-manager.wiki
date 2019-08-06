@@ -1,6 +1,6 @@
 # Minecraft Manager
 ## Profiles
-- About profiles
+- [About profiles](https://github.com/stairman06/minecraft-manager/wiki/About-Profiles)
 - Creating a profile
 - Importing a profile
 - Installing a custom version
