@@ -1,12 +1,18 @@
 # Minecraft Manager
 ## Profiles
+- About profiles
 - Creating a profile
 - Importing a profile
 - Installing a custom version
-- Installing mods
-- Advanced Settings
-## Modpacks
+- Installing individual mods
+- Profile quick actions
+- The profile page
+- Advanced profile settings
+## Discover/Modpacks
+- About the discover tab
 - Installing modpacks
 - Updating modpacks
+- The modpack page
 ## Everything else
 - Settings
+- The download button
