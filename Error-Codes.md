@@ -1,0 +1,1 @@
+# Comprehensive list of all error codes in Minecraft Manager
