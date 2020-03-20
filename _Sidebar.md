@@ -17,5 +17,3 @@
 - Settings
 - The download button
 - [Error Codes](https://github.com/stairman06/minecraft-manager/wiki/Error-Codes)
-## Technical stuff
-- [Forge 1.13+](https://github.com/stairman06/minecraft-manager/wiki/Forge-1.13-)
