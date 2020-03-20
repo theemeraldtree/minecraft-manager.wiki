@@ -1,6 +1,6 @@
 ## [Minecraft Manager](https://theemeraldtree.net/mcm/)
 ## Profiles
-- [About profiles](https://github.com/stairman06/minecraft-manager/wiki/About-Profiles)
+- [What are Profiles?](https://github.com/theemeraldtree/minecraft-manager/wiki/What-are-profiles%3F)
 - Creating a profile
 - Importing a profile
 - Installing a framework (i.e Forge)
