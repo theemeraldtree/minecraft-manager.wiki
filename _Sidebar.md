@@ -4,7 +4,7 @@
 - [Creating a Profile](https://github.com/theemeraldtree/minecraft-manager/wiki/Creating-a-Profile)
 - [Sharing Profiles](https://github.com/theemeraldtree/minecraft-manager/wiki/Sharing-Profiles)
 - [Installing Frameworks](https://github.com/theemeraldtree/minecraft-manager/wiki/Installing-Frameworks)
-- Installing Mods
+- [Installing Mods](https://github.com/theemeraldtree/minecraft-manager/wiki/Installing-Mods)
 - Installing everything else
 - Profile Quick Actions
 ### Discover
