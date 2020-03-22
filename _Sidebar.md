@@ -5,8 +5,7 @@
 - [Sharing Profiles](https://github.com/theemeraldtree/minecraft-manager/wiki/Sharing-Profiles)
 - [Installing Frameworks](https://github.com/theemeraldtree/minecraft-manager/wiki/Installing-Frameworks)
 - [Installing Mods](https://github.com/theemeraldtree/minecraft-manager/wiki/Installing-Mods)
-- Installing everything else
-- Profile Quick Actions
+- [Installing everything else](https://github.com/theemeraldtree/minecraft-manager/wiki/Installing-Everything-Else)
 ### Discover
 - About Discover
 - Installing Modpacks
