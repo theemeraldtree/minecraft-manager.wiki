@@ -1,0 +1,3 @@
+**The Discover tab** allows you to search for Modpacks directly from CurseForge, and install them with one click. When you install a Modpack, allow of the mods, config files, and anything else that it needs will automatically be downloaded and installed, as well as the corret version of Minecraft and the Modloaders that it requires.
+
+_Minecraft Manager is not endorsed by, affiliated with, or otherwise related to CurseForge, Twitch, or Amazon._
