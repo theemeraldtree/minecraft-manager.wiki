@@ -8,4 +8,4 @@ This reason for this warning appearing **is not that the program is malicious.**
 To bypass this warning, click "More Info," then "Run anyway"
 
 
-Mediating this problem is currently not possible at the moment. To solve it, a code signing certificate would be required, which costs hundreds of dollars.
+Mediating this problem is currently not possible at the moment. To solve it, either an expensive code signing certificate would be required, or many people would need to download Minecraft Manager in order for it to be exempt from the SmartScreen warning.
